@@ -1,0 +1,1 @@
+Nothing yet! Have a question? Post it in [Issues](https://github.com/pleasecmd/please/issues) or head over to the [Discussions](https://github.com/pleasecmd/please/discussions) page.
