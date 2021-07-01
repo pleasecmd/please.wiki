@@ -9,7 +9,7 @@ Default configuration file is taken from the Please repo, based on the OS and th
   "useCNF": true,
   "log": 1,
   "silentInstall": true,
-  "update": true,
+  "update": true
 }
 ```
 
