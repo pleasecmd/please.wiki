@@ -42,11 +42,11 @@ Please first tries the exact values for each of the parameters, then switches to
 
 ## Module definitions
 
-Each module, can be either a JavaScript file, or a subdirectory. If the module is a subdirectory, please expects an `index.js` file in that directory as the entry point of the module. A `package.json` file can be added to the module subdirectory, the dependencies listen in the `package.json` file will be installed before running the command.
+Each module, can be either a JavaScript file, or a subdirectory. If the module is a subdirectory, please expects an `index.js` file in that directory as the entry point of the module. A `package.json` file can be added to the module subdirectory, the dependencies listed in the `package.json` file get installed before running the command.
 
-Depending on the module type, modules need to export a specific function:
+Depending on the their function and use case, modules need to export a specific function:
 
-| Type | Exported function | Arguments |
+| Function | Should export | Should expect arguments |
 | :--- | :---------------- | :-------- |
 | install | `install` | `config` |
 | build | `build` | `config` |
@@ -56,4 +56,12 @@ Depending on the module type, modules need to export a specific function:
 Where:
 
 1. `config` argument, is the Please config file, parsed, all CLI overrides and flags included.
-2. `argv` are the arguments passed to the command by the user
+2. `argv` are the arguments passed to the command by the user.
+
+## Module examples
+
+| Command | Module type | OS | Variant | Release | Arch | Description |
+| :------ | :---------- | :- | :------ | :------ | :--- | :---------- |
+| [reverse](https://github.com/pleasecmd/repo/blob/master/commands/reverse/script/any.any.any.any.js) | Script (file) | Any | Any | Any | Any | A command that prints the input in reverse |
+| [download](https://github.com/pleasecmd/repo/tree/master/commands/download/script/any.any.any.any) | Script (directory) | Any | Any | Any | Any | A command that downloads and saves a single file |
+| [docker](https://github.com/pleasecmd/repo/blob/master/commands/docker/install/linux.ubuntu.any.x64.js) | Install (file) | Linux | Ubuntu | Any | x64 | Install file for docker, Ubuntu specific |
