@@ -28,7 +28,7 @@ Where:
 
 1. `os` is the OS name, type, class or family (eg. `windows`, `macos`, `bsd`, `linux` or `any`)
 2. `variant` is the distribution, variant or version (eg. `10`, `ubuntu`, `debian`, `freebsd` or `any`)
-3. `release` is the version, release or build number (eg. `18363`, `20.04`, `10` or `any`)
+3. `release` is the subversion, release or build number (eg. `18363`, `20.04`, `10` or `any`)
 4. `arch` is the cpu architecture (eg. `arm64`, `x64`, or `any`)
 
 Please first tries the exact values for each of the parameters, then switches to `any` one parameter at a time from right to left. The `any` exchange order is as follows:
