@@ -8,4 +8,4 @@
 ### Developer's guide
 
 [Repository](https://github.com/pleasecmd/please/wiki/Repository)<br>
-[Repository](https://github.com/pleasecmd/please/wiki/Please_API)
+[Please API](https://github.com/pleasecmd/please/wiki/Please_API)
