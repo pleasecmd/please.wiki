@@ -51,7 +51,7 @@ const { home } = require("@please.dev/lib/utils/home");
 home(...names);
 ```
 
-The `home` function expects one or more `names`. It joins all the home directory of the current user, and `names` using the `path.join` node module, then returns it as its result.
+The `home` function expects one or more `names`. It joins the home directory of the current user and `names` together using the `path.join` node module, then returns it as its result.
 
 ### spawn
 
