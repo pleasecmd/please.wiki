@@ -62,6 +62,6 @@ Where:
 
 | Command | Module type | OS | Variant | Release | Arch | Description |
 | :------ | :---------- | :- | :------ | :------ | :--- | :---------- |
-| [reverse](https://github.com/pleasecmd/repo/blob/master/commands/reverse/script/any.any.any.any.js) | Script (file) | Any | Any | Any | Any | A command that prints the input in reverse |
+| [reverse](https://github.com/pleasecmd/repo/blob/master/commands/reverse/script/any.any.any.any.js) | Script (file) | Any | Any | Any | Any | A command that prints back the input in reverse |
 | [download](https://github.com/pleasecmd/repo/tree/master/commands/download/script/any.any.any.any) | Script (directory) | Any | Any | Any | Any | A command that downloads and saves a single file |
 | [docker](https://github.com/pleasecmd/repo/blob/master/commands/docker/install/linux.ubuntu.any.x64.js) | Install (file) | Linux | Ubuntu | Any | x64 | Install file for docker, Ubuntu specific |
