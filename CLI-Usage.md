@@ -14,7 +14,7 @@ Commands:
 Options:
       --version         Show version number                            [boolean]
       --help            Show help                                      [boolean]
-  -U, --no-update       Disable repo updates                           [boolean]
+  -u, --update          Enable repo updates                            [boolean]
   -l, --log             Log level verbosity                             [number]
   -S, --silent          Mute all messages                              [boolean]
   -V, --verbose         Log all messages                               [boolean]
@@ -28,10 +28,16 @@ To enable a flag, simply provide it to the `please` command:
 please --silent git clone ...
 ```
 
-To disable a flag, you can do:
+To disable a flag, you can either do:
 
 ```bash
 please --silent-install=false git clone ...
+```
+
+Or prefix it with `no`:
+
+```bash
+please --no-silent-install git clone ...
 ```
 
 You can set default values for these arguments in the please configuration file.
