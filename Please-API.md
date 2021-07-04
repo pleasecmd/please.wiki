@@ -73,7 +73,7 @@ const { info } = require("@please.dev/lib/log");
 info({ text, config, level = 3, progress = false });
 ```
 
-The `info` function expects an `object` as input. The `level` fields defines the importance level of this info message, use `3` for important, and `4` for non-important messages. Depending on the `level` field and the log level defined in `config`, the `info` function may or may not display the value of the `text` field to the user. If `progress` is set to `true`, an animated circular progress symbol will be displayed to the user before the `text` field, in that case the function returns a `progress` object. The spinner can be stoped using the `progress.stop()` method.
+The `info` function expects an `object` as input. The `level` field defines the importance level of the info message, use `3` for important, and `4` for non-important messages. Depending on the `level` field and the log level defined in the `config`, the `info` function may or may not display the value of the `text` field to the user. If `progress` is set to `true`, an animated circular progress symbol will be displayed to the user before the `text` field, in that case the function returns a `progress` object. The spinner can be stoped using the `progress.stop()` method.
 
 ### progress
 
@@ -113,7 +113,7 @@ The `message` function expects an `object` as input. The `message` is used to im
 
 ## OS
 
-The `os` module contains functions to get information about the current environment, and also utilities to work with common operating systems and their package managers.
+The `os` module contains functions to get information about the current environment, and also provides the utilities to work with common operating systems and their package managers.
 
 ### getOSInfo
 
@@ -141,7 +141,7 @@ Where
 const { managers } = require("@please.dev/lib/os");
 ```
 
-The `managers` object holds all `manager` objects defined by the `os.managers` submodule. They keys of the `managers` object are the OS name, and the value are the manager object for that OS respectively. The following operating systems are currently implemented:
+The `managers` object holds all `manager` objects defined by the `os.managers` submodule. The keys of the `managers` object are the OS names, and the values are the manager objects for the key OS respectively. The following operating systems are currently implemented:
 
 | Name | Key |
 | :--- | :-- |
@@ -152,7 +152,7 @@ The `managers` object holds all `manager` objects defined by the `os.managers` s
 | Raspbian | `raspbian` |
 | Ubuntu | `ubuntu` |
 
-Note that managers can be imported individually:
+Note that managers can be imported directly and individually:
 
 ```JavaScript
 const { ubuntu } = require("@please.dev/lib/os/managers/ubuntu");
