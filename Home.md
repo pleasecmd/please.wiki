@@ -21,7 +21,7 @@ ADD https://get.please.dev/${VERSION}/${OS}/${ARCH} /usr/local/bin/please
 RUN chmod +x /usr/local/bin/please
 ```
 
-The `https://get.please.dev/${VERSION}/${OS}/${ARCH}` is used to download bundled Please packages from GitHub. The `OS` and `ARCH` parameters are optional, they default to `linux` and `x64` respectively.
+The `https://get.please.dev/${VERSION}/${OS}/${ARCH}` address can be used to download bundled Please packages from GitHub. The `OS` and `ARCH` parameters are optional, they default to `linux` and `x64` respectively.
 
 Check out [https://github.com/pleasecmd/please/blob/master/examples/docker](examples/docker) to see a working example.
 
