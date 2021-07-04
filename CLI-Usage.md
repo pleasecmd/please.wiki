@@ -34,7 +34,7 @@ To disable a flag, you can do:
 please --silent-install=false git clone ...
 ```
 
-You can set default values for these in please configuration file.
+You can set default values for these arguments in the please configuration file.
 
 ### Log levels
 
