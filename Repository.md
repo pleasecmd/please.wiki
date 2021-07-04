@@ -31,7 +31,7 @@ Where:
 3. `release` is the subversion, release or build number (eg. `18363`, `20.04`, `10` or `any`)
 4. `arch` is the cpu architecture (eg. `arm64`, `x64`, or `any`)
 
-Please first tries the exact values for each of the parameters, then switches to `any` one parameter at a time from right to left. The `any` exchange order is as follows:
+Please first tries the exact values for each of the parameters, then switches to `any`, one parameter at a time from right to left. The `any` exchange order is as follows:
 
 1. `${os}.${variant}.${release}.${arch}`
 2. `${os}.${variant}.${release}.any`
