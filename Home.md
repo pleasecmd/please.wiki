@@ -35,7 +35,7 @@ Using please is very easy, want to use a command named `xyz`? Just add please be
 please xyz
 ```
 
-You can pass any arguments you want to the command, just remember to put them in from of the command, otherwise they will be treated as an argument meant for `please` command itself:
+You can pass any arguments you want to the command, just remember to put them in front of the command, otherwise they will be treated as an argument meant for `please` command itself:
 
 ```bash
 please git clone git@github.com:user/project.git
