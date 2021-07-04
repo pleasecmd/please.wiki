@@ -8,7 +8,7 @@ Please was written, mainly, to simplify DevOps; `please git` should give you `gi
 
 ## How do I install it?
 
-Best way to install Please is to use NPM:
+The best way to install Please is to use NPM:
 
 ```bash
 sudo npm i -g @please.dev/cli
