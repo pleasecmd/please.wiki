@@ -27,4 +27,4 @@ Here are the available configuration fields and a short description for each one
 | verbose | Display all messages, installation messages are displayed, command output is piped to stdout. You can override it using the `--verbose` CLI flag. |
 | silentInstall | Installation messages are ignored. You can override it using the `--silent-install` CLI flag. |
 | silentRun | Command output is suppressed. You can override it using the `--silent-run` CLI flag. |
-| update | Enables or disables updating the please repo. If enabled, Please pulls the latest changes from GitHub before each install. If git isn't enabled, the repo tarball will be used instead. You can override it using the `--no-update` CLI flag. |
+| update | Enables or disables updating the please repo. If enabled, Please pulls the latest changes from GitHub before each install. If git isn't enabled, the repo tarball will be used instead. You can override it using the `--update` CLI flag. |
