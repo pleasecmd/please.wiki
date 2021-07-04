@@ -1,4 +1,4 @@
-Please API can be imported and used on any of the JavaScript files in the Please repository, there is no need to install it. The please API can be accessed under `@please.dev/lib` namespace.
+The Please API can be imported and used on any of the JavaScript files in the Please repository, there is no need to install it. The please API can be accessed under `@please.dev/lib` namespace.
 
 ## Core
 
