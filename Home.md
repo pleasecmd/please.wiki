@@ -23,7 +23,7 @@ RUN chmod +x /usr/local/bin/please
 
 The `https://get.please.dev/${VERSION}/${OS}/${ARCH}` address can be used to download bundled Please packages from GitHub. The `OS` and `ARCH` parameters are optional, they default to `linux` and `x64` respectively.
 
-Check out [https://github.com/pleasecmd/please/blob/master/examples/docker](examples/docker) to see a working example.
+Checkout [examples/docker](https://github.com/pleasecmd/please/blob/master/examples/docker) for a working example.
 
 Please is an experimental tool, it is not mature and well known yet, but hopefully it will get into the software repositories of major distributions soon, adding more ways of installing it on your environment.
 
