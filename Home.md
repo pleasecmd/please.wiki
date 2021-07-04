@@ -4,7 +4,7 @@ Welcome to the please wiki!
 
 Please is an on-demand command installer, you can say it's sort of a declarative package installer; you don't tell it how to get the commands, you just want to use the commands and you want to use them right away.
 
-Please was written, mainly, to simplify DevOps; `please git` should give you `git` in any OS, in any environment, any architecture. You've got a `Dockerfile` that uses Ubuntu as base, and you want to switch to Alpine? That's alright, just go on and change the `FROM` value, all your please commands remain the same. Focus on getting the job done, not installing the dependencies.
+Please was written, mainly, to simplify DevOps; `please git` should give you `git` in any OS, in any environment, any architecture. You've got a `Dockerfile` that uses Ubuntu as a base, and you want to switch to Alpine? That's alright, just go on and change the `FROM` value, all your please commands remain the same. Focus on getting the job done, not installing the dependencies.
 
 ## How do I install it?
 
