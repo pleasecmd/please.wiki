@@ -44,9 +44,9 @@ Please first tries the exact values for each of the parameters, then switches to
 
 Each module, can either be a JavaScript file, or a subdirectory. If the module is a subdirectory, please expects an `index.js` file in that directory as the entry point of the module. A `package.json` file can be added to the module subdirectory, the dependencies listed in the `package.json` file get installed before running the command.
 
-Depending on the their function and use case, modules need to export a specific function:
+Depending on the their functionality and use case, modules need to export a specific JavaScript function:
 
-| Function | Should export | Should expect arguments |
+| Functionality | Should export | Should expect arguments |
 | :--- | :---------------- | :-------- |
 | install | `install` | `config` |
 | build | `build` | `config` |
