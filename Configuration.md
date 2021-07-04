@@ -1,4 +1,4 @@
-You can create a `.please.config.json` or a `.please/config.json` file in your home directory to configure the functionality of Please. This configuration file can also set default values for the CLI interface flags. Available options are:
+You can create a `.please.config.json` or a `.please/config.json` file in your home directory to configure the functionality of Please. This configuration file can also set default values for the CLI interface flags.
 
 Default configuration file is taken from the Please repo, based on the OS and the environment where the Please command is running. You can find default configs for each environment on [the please repo](https://github.com/pleasecmd/repo/tree/master/configs). If there are no user defined configuration files, and a config file is not available for the current environment, the following configuration is used:
 
