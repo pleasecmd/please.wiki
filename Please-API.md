@@ -64,7 +64,7 @@ The `spawn` command expects a `command` name, an `argv` to be passed to the `com
 
 ## Log
 
-The `log` submodule includes all functions used for logging.
+The `log` submodule includes all the functions used for logging.
 
 ### info
 
