@@ -7,6 +7,7 @@ Default configuration file is taken from the Please repo, based on the OS and th
   "preferred": ["install", "prebuilt", "script", "build"],
   "installWith": ["default"],
   "useCNF": true,
+  "allowUnsafe": false,
   "log": 1,
   "silentInstall": true,
   "update": true
@@ -22,6 +23,7 @@ Here are the available configuration fields and a short description for each one
 | preferred | Which way of installation should Please use first? List them all in order, you can also exclude the ones you don't want to use at all. |
 | installWith | What package manager should be used for installation? This is useful for platforms that support multiple package managers, for example `ports` or `brew` on macOS. The functionality for this option is not implemented, yet. |
 | useCNF | Should we use [CNF](https://command-not-found.com/) as a fallback? Or should we just use the Please repository? This option is enabled by default, but will be disabled as soon as we have a decent amount of commands in our official repository. |
+| allowUnsafe | Allows unsafe installations from CNF. Turn this on only if you trust CNF |
 | log | This sets the default log level for Please. You can override it using the `--log` CLI flag. |
 | silent | Mutes all messages, installation messages are suppressed, commands run silently. You can override it using the `--silent` CLI flag. |
 | verbose | Display all messages, installation messages are displayed, command output is piped to stdout. You can override it using the `--verbose` CLI flag. |
