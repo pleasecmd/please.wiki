@@ -20,6 +20,7 @@ Options:
   -V, --verbose         Log all messages                               [boolean]
   -s, --silent-run      Run command silently                           [boolean]
   -I, --silent-install  Silence all install logs                       [boolean]
+  -a, --allow-unsafe    Allow unsafe installs                          [boolean]
 ```
 
 To enable a flag, simply provide it to the `please` command:
