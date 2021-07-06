@@ -14,6 +14,12 @@ The best way to install Please is to use NPM:
 sudo npm i -g @please.dev/cli
 ```
 
+Alternatively, if you are on Linux or macOS, you can do:
+
+```bash
+curl https://install.please.dev -s | sh
+```
+
 In Dockerfiles, if you already have Node.js installed, it is recommended to use npm to install it, otherwise you can just `ADD` it to your Dockerfile like this:
 
 ```Dockerfile
