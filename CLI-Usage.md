@@ -19,7 +19,7 @@ Options:
   -S, --silent          Mute all messages                              [boolean]
   -V, --verbose         Log all messages                               [boolean]
   -s, --silent-run      Run command silently                           [boolean]
-  -I, --silent-install  Silence all install logs                       [boolean]
+  -I, --silent-install  Silence install logs                           [boolean]
   -a, --allow-unsafe    Allow unsafe installs                          [boolean]
 ```
 
@@ -57,4 +57,6 @@ Please supports five log levels:
 
 Default log level is 1. Note that log levels are for internal please specific messages,
 they do not affect installation messages or the output of the running command,
-to control those you should use `verbose`, `silent`, `silent-install` or `silent-run` flags.
+to control those you should use `silent-install` or `silent-run` flags.
+
+The `silent` flag sets the log level to 1, the `verbose` flag sets it to 4.
